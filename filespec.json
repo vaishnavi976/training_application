@@ -1,0 +1,105 @@
+{
+  "project": "AI Mentorship Program and Training Portal",
+  "files": [
+    {
+      "path": "/server.ts",
+      "type": "logic",
+      "purpose": "Express backend server managing REST API endpoints and lazy Gemini client integrations."
+    },
+    {
+      "path": "/index.html",
+      "type": "markup",
+      "purpose": "Root application document setting custom viewport titles."
+    },
+    {
+      "path": "/api.md",
+      "type": "documentation",
+      "purpose": "Documents REST API payload models, endpoints, and server mock-answers."
+    },
+    {
+      "path": "/filespec.md",
+      "type": "documentation",
+      "purpose": "Lists codebase file specifications and architecture layers."
+    },
+    {
+      "path": "/filespec.json",
+      "type": "documentation",
+      "purpose": "Machine-readable JSON representation of all workspace file purposes."
+    },
+    {
+      "path": "/functionspec.md",
+      "type": "documentation",
+      "purpose": "Details every function, hook, state handler, and endpoint callback."
+    },
+    {
+      "path": "/src/main.tsx",
+      "type": "bootstrap",
+      "purpose": "React application bootstrapper."
+    },
+    {
+      "path": "/src/App.tsx",
+      "type": "display",
+      "purpose": "Constructs the presentation dashboard structural bento-grid."
+    },
+    {
+      "path": "/src/index.css",
+      "type": "styling",
+      "purpose": "Configures Google Fonts and initializes Tailwind CSS theme variables."
+    },
+    {
+      "path": "/src/types.ts",
+      "type": "logic",
+      "purpose": "TypeScript contracts defining Modules, Trainings, Slides, and Instructors."
+    },
+    {
+      "path": "/src/mock-data.json",
+      "type": "data",
+      "purpose": "Holds full corporate syllabus modules, text slide decks, and advisor profiles."
+    },
+    {
+      "path": "/src/hooks/usePortalState.ts",
+      "type": "logic",
+      "purpose": "Houses 105 lines of React hooks managing active filters, quiz triggers, and API handshakes."
+    },
+    {
+      "path": "/src/components/PortalHeader.tsx",
+      "type": "display",
+      "purpose": "Header navbar bar including brand titles and workspace resets."
+    },
+    {
+      "path": "/src/components/PortalStats.tsx",
+      "type": "display",
+      "purpose": "Top tracker detailing lesson counts and animated progress meters."
+    },
+    {
+      "path": "/src/components/PortalFilters.tsx",
+      "type": "display",
+      "purpose": "Dropdown selectors and interactive training lists."
+    },
+    {
+      "path": "/src/components/TrainingViewer.tsx",
+      "type": "display",
+      "purpose": "Controls split side-by-side or solo video/slides streams."
+    },
+    {
+      "path": "/src/components/SlidesViewer.tsx",
+      "type": "display",
+      "purpose": "Renders slides titles, bullets list, monospaced diagrams, and slide pagination dots."
+    },
+    {
+      "path": "/src/components/InstructorCard.tsx",
+      "type": "display",
+      "purpose": "Profile layouts displaying credentials, rating stats, and biographies."
+    },
+    {
+      "path": "/src/components/QuizSection.tsx",
+      "type": "display",
+      "purpose": "Multiple-choice comprehension checkpoints returning visual feedback."
+    },
+    {
+      "path": "/src/components/MentorshipDiscussion.tsx",
+      "type": "display",
+      "purpose": "Form fields for student issues and chat boards showing advisor replies."
+    }
+  ]
+}
